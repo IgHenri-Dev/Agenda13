@@ -1,0 +1,74 @@
+/*Classe criada para a fonte do texto de titulo do topico*/
+.fonte{
+    font-style: italic;
+    color: darkgrey;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+/*classe criada para alinhamento das imagens e ocultação do texto alternativo caso a imagem apareça */ 
+.imag{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+
+/*Classe criada para a fonte do texto de descrição*/
+
+p{
+    color: black;
+    font-size: 12px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+     max-width: 300px;
+    margin: 10px auto;
+
+}
+
+/* ativa o flexbox para coluna lado a lado*/
+.container{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+}
+
+/*classe criada para alinhamento a esquerda*/
+.esq{
+    width: 33.3%;
+
+}
+
+/*classe criada para alinhamento centralizado*/
+
+.centro{
+    width: 33.3%;
+
+}
+
+/*classe criada para alinhamento a direita*/
+
+.dir{
+    width: 33.3%;
+
+}
+
+/*classe criada para texto do Titulo principal*/
+
+h1{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: bolder;
+
+}
+
+/*classe criada para texto dos subtitulos */
+
+h2{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    font-weight: bolder;
+}
